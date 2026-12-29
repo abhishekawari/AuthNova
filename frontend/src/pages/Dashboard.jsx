@@ -17,7 +17,7 @@ function Dashboard() {
 
     const getDashboard = async () => {
       try {
-        const response = await fetch("http://localhost:5000/protected", {
+        const response = await fetch("https://authnova-backend.onrender.com/protected", {
           method: "GET",
           headers: {
             Authorization: `Bearer ${token}`
